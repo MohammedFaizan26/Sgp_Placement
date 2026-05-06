@@ -1,0 +1,51 @@
+.company-logos-section {
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 18px 0;
+}
+
+.company-logos-container {
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    overflow-x: auto;
+    padding: 0 24px;
+}
+
+/* Hide scrollbar */
+.company-logos-container::-webkit-scrollbar {
+    display: none;
+}
+
+.company-logo-card {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 140px;
+}
+
+.company-logo-card img {
+    height: 48px;
+    max-width: 160px;
+    object-fit: contain;
+    /* Removed grayscale to ensure proper visibility and color */
+    filter: none;
+    opacity: 1;
+    transition: transform 0.3s ease;
+}
+
+.company-logo-card img:hover {
+    transform: scale(1.1);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .company-logo-card img {
+        height: 36px;
+    }
+}

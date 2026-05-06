@@ -1,0 +1,74 @@
+/* ===== MARQUEE CONTAINER ===== */
+.marquee-container {
+    width: 100%;
+    overflow: hidden;
+    background: #ffffff;
+    padding: 16px 0;
+    border-top: 1px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+/* ===== MOVING STRIP ===== */
+.marquee-content {
+    display: flex;
+    width: max-content;
+    animation: marquee 30s linear infinite;
+}
+
+/* Pause on hover */
+.marquee-container:hover .marquee-content {
+    animation-play-state: paused;
+}
+
+/* ===== LOGO WRAPPER ===== */
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 160px;
+    padding: 0 20px;
+}
+
+/* ===== LOGO IMAGE ===== */
+.company-logo-ticker {
+    height: 54px;
+    max-width: 150px;
+    object-fit: contain;
+    filter: none;
+    opacity: 1;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Hover effect */
+.logo-wrapper:hover .company-logo-ticker {
+    transform: scale(1.15);
+}
+
+/* ===== FALLBACK TEXT ===== */
+.logo-text {
+    white-space: nowrap;
+    text-align: center;
+}
+
+/* ===== KEYFRAMES ===== */
+@keyframes marquee {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .logo-wrapper {
+        min-width: 150px;
+        padding: 0 20px;
+    }
+
+    .company-logo-ticker {
+        height: 40px;
+    }
+}
